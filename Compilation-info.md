@@ -12,23 +12,25 @@ Install [Git](https://git-scm.com/) on your computer navigate to the folder wher
 
 ## 2. Download the Required External Dependencies
 
->The Pugvania project makes use of the following external dependencies, that are not included in the repository. To be >able to compile the Pugvania project, download these to your computer and specify their location through environment >variables. 
+>The Pugvania project makes use of the following external dependencies, that are not included in the repository. To be able to compile the Pugvania project, download these to your computer and specify their location through environment variables. 
 
 ### Boost 
 
-Download [Boost](http://www.boost.org/) and specify its root directory using environment variable 'BOOST_ROOT'*. 
+Download [Boost](http://www.boost.org/) and specify its root directory using environment variable 'BOOST_ROOT' **(note1)**. 
 
->Boost is a large library that contains a large variety of functionality for C++ programming. It is used throughout the >Pugvania project.
+>Boost is a large library that contains a large variety of functionality for C++ programming. It is used throughout the Pugvania project.
 
 ### GLFW
 
-Download [GLFW](http://www.glfw.org/) and specify its root directory using environment variable 'GLFW_ROOT'*.
+Download [GLFW](http://www.glfw.org/) and specify its root directory using environment variable 'GLFW_ROOT' **(note1)**.
 
->GLFW is a library that handles window management, input management and graphics rendering using OpenGL. It is a platform >independent library.
+>GLFW is a library that handles window management, input management and graphics rendering using OpenGL. It is a platform independent library.
+
+***
 
 >We choose not to include large dependencies in the repository, to retain a small repository size.
 
->\* To set an environment variable on Windows, navigate to your *Control Panel* and choose *System and Security* followed >by *System*. In the left-hand menu click *Advanced system settings* and click *Environment Variables...* under the >*Advanced* tab. Add a new system variable (or user variable). For the variable name, choose the names indicated above >(e.g. 'BOOST_ROOT') and for the path choose the folder where you stored the dependency (e.g.  >*C:/programming/boost_1_63_0*). Click *Okay* in the opened dialogue windows to apply the settings. 
+>**(note1)** To set an environment variable on Windows, navigate to your *Control Panel* and choose *System and Security* followed by *System*. In the left-hand menu click *Advanced system settings* and click *Environment Variables...* under the *Advanced* tab. Add a new system variable (or user variable). For the variable name, choose the names indicated above (e.g. 'BOOST_ROOT') and for the path choose the folder where you stored the dependency (e.g.  *C:/programming/boost_1_63_0*). Click *Okay* in the opened dialogue windows to apply the settings. 
 
 ## 3. Create a Project for your Development Environment using CMake
 
