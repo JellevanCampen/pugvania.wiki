@@ -4,4 +4,4 @@ Welcome to the pugvania wiki! The Pugvania project contains the implementation o
 
 ## Sections
 
-Compilation Info
+[Compilation Info](https://github.com/JellevanCampen/pugvania/wiki/Compilation-info)
